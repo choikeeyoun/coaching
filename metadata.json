@@ -1,0 +1,6 @@
+{
+  "name": "AI Personal Color Consultant",
+  "description": "AI-powered personal color analysis tool. Discover your perfect palette, seasonal type, and styling tips from a single photo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
